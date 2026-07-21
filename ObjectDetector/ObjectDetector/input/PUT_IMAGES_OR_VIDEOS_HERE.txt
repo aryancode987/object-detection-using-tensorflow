@@ -1,0 +1,4 @@
+Drop your images (.jpg, .png) or videos (.mp4, .avi) here,
+then run:
+
+    python main.py --source input/yourfile.jpg
